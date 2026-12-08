@@ -13,7 +13,7 @@
 - **부품:** [ESP32-C3 SuperMini](https://a.aliexpress.com/_c3bHmiRj), [0.96" SSD1306 I2C OLED](https://link.coupang.com/a/jhlZHxcMO4), [SG90 서보](https://a.aliexpress.com/_c3PDo8lf), [TP4056 Type-C 모듈](https://a.aliexpress.com/_c3Qdtbpb)(5V 입력만 사용)
 - **배선:** 5V ← 모듈 IN+, 서보 빨강 · GND ← 모듈 IN−, 서보 갈색, OLED GND · 3V3 ← OLED VDD · G3 ← 서보 신호 · G9 ← OLED SCK · G8 ← OLED SDA
 - **펌웨어 설치:** 제작 가이드의 "펌웨어 자동설치" 버튼 (PC 크롬/엣지). 또는 `firmware/riddle_safe_box`를 아두이노 IDE로 업로드 (ESP32C3 Dev Module, USB CDC On Boot: Enabled, 라이브러리 U8g2 · ESP32Servo)
-- **기본 관리자 비밀번호:** `admin1234` — 처음 접속하면 반드시 변경하십시오.
+- **기본 관리자 비밀번호:** `admin1234`
 
 ## English
 
