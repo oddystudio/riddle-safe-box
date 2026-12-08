@@ -13,6 +13,7 @@
 - **부품:** [ESP32-C3 SuperMini](https://a.aliexpress.com/_c3bHmiRj), [0.96" SSD1306 I2C OLED](https://link.coupang.com/a/jhlZHxcMO4), [SG90 서보](https://a.aliexpress.com/_c3PDo8lf), [TP4056 Type-C 모듈](https://a.aliexpress.com/_c3Qdtbpb)(5V 입력만 사용)
 - **배선:** 5V ← 모듈 IN+, 서보 빨강 · GND ← 모듈 IN−, 서보 갈색, OLED GND · 3V3 ← OLED VDD · G3 ← 서보 신호 · G9 ← OLED SCK · G8 ← OLED SDA
 - **펌웨어 설치:** 제작 가이드의 "펌웨어 자동설치" 버튼 (PC 크롬/엣지). 또는 `firmware/riddle_safe_box`를 아두이노 IDE로 업로드 (ESP32C3 Dev Module, USB CDC On Boot: Enabled, 라이브러리 U8g2 · ESP32Servo)
+- **기본 문제 언어:** 가이드 페이지를 영어로 보고 설치하면 영어 기본 문제가 들어갑니다. 아두이노 IDE로 올릴 때는 코드 위쪽의 `DEFAULT_LANG_EN`을 1로 바꾸면 영어가 됩니다.
 - **기본 관리자 비밀번호:** `admin1234`
 
 ## English
@@ -22,6 +23,7 @@ Join the box's own Wi-Fi (`OPEN_ME`) with a phone and answer the riddles; on the
 - **Parts:** [ESP32-C3 SuperMini](https://a.aliexpress.com/_c3bHmiRj), [0.96" SSD1306 I2C OLED](https://link.coupang.com/a/jhlZHxcMO4), [SG90 servo](https://a.aliexpress.com/_c3PDo8lf), [TP4056 Type-C module](https://a.aliexpress.com/_c3Qdtbpb) (5 V input only)
 - **Wiring:** 5V ← module IN+, servo red · GND ← module IN−, servo brown, OLED GND · 3V3 ← OLED VDD · G3 ← servo signal · G9 ← OLED SCK · G8 ← OLED SDA
 - **Firmware:** use "Auto-install firmware" in the build guide (Chrome/Edge on a computer), or upload `firmware/riddle_safe_box` with Arduino IDE (ESP32C3 Dev Module, USB CDC On Boot: Enabled, libraries U8g2 and ESP32Servo)
+- **Default riddles:** installing from the guide in English puts in English default riddles. With the Arduino IDE, set `DEFAULT_LANG_EN` near the top of the sketch to 1.
 - **Default admin password:** `admin1234` — change it on first login.
 
 ---

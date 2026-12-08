@@ -47,6 +47,25 @@ const bool RESET_ON_CLOSE = true;
 const int MAX_RIDDLES = 5;
 struct Riddle { const char* question; const char* answers; const char* hint; };
 
+// Language of the default riddles and letter: 0 = Korean, 1 = English.
+// The web installer on the build guide picks this to match the guide's language.
+#ifndef DEFAULT_LANG_EN
+#define DEFAULT_LANG_EN 0
+#endif
+
+#if DEFAULT_LANG_EN
+const Riddle DEFAULT_RIDDLES[] = {
+  { "What walks on four legs in the morning, two at noon and three in the evening?",
+    "human|person|a human|a person|man|사람|인간",
+    "The Sphinx asked this one. The answer is you!" },
+  { "What gets shorter the more you use it?",
+    "pencil|a pencil|crayon|a crayon|연필|크레파스|크레용",
+    "You'll find it in a pencil case." },
+  { "The day we first met? (4 digits, e.g. 0315)",   // <- replace with a riddle only you two know
+    "0315",
+    "It was spring, just before the cherry blossoms!" },
+};
+#else
 const Riddle DEFAULT_RIDDLES[] = {
   { "아침엔 네 발, 점심엔 두 발, 저녁엔 세 발로 걷는 것은?",
     "사람|인간|human|person",
@@ -58,12 +77,19 @@ const Riddle DEFAULT_RIDDLES[] = {
     "0315",
     "봄이었어. 벚꽃 피기 직전!" },
 };
+#endif
 const int NUM_DEFAULT = sizeof(DEFAULT_RIDDLES) / sizeof(DEFAULT_RIDDLES[0]);
 
 // Default letter shown on the phone once all riddles are solved and the door opens (\n = new line)
+#if DEFAULT_LANG_EN
+const char* DEFAULT_LETTER =
+  "Congratulations! You solved every riddle.\n"
+  "The treasure is inside the box. Open it!";
+#else
 const char* DEFAULT_LETTER =
   "축하해! 모든 문제를 풀었어.\n"
   "보물은 상자 안에 있어. 열어봐!";
+#endif
 
 // Admin page password. Log in once and change it on the admin page.
 const char* DEFAULT_ADMIN_PW = "admin1234";
